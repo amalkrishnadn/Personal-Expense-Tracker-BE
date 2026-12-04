@@ -1,0 +1,26 @@
+{
+  "transactions": [
+    {
+      "title": "Salary",
+      "amount": 80000,
+      "type": "income",
+      "category": "salary",
+      "date": "2026-12-04",
+      "paymentMethod": "UPI",
+      "description": "",
+      "id": "qVctvRpFOHs"
+    },
+    {
+      "title": "Grocery",
+      "amount": 1250,
+      "type": "expense",
+      "category": "bills",
+      "date": "2026-12-04",
+      "paymentMethod": "UPI",
+      "description": "",
+      "id": "PBcKfB2NUJM"
+    }
+  ],
+  "budgets": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
